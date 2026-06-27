@@ -4,7 +4,7 @@ Bug tracking app made with PERN + TS
 
 ## Demo
 
-[Deployed on Netlify (front-end) & Heroku (back-end)](https://abugtracker.netlify.app)
+Run locally with the instructions below.
 
 ## Built using
 
